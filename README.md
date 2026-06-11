@@ -1,7 +1,7 @@
-# StudentGradeBook
+# StudentGradeTracker
 
 ## Description
-A Java-based Student Gradebook application that allows users to manage student records, calculate grades, and display academic performance.
+A Java-based Student Grade Tracker application that allows users to manage student records, calculate grades, and display academic performance.
 
 ## Features
 - Add student details
